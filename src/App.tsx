@@ -7,7 +7,6 @@ import Index from "./pages/Index";
 import Solutions from "./pages/Solutions";
 import WhoWeServe from "./pages/WhoWeServe";
 import Contact from "./pages/Contact";
-import Admin from "./pages/Admin";
 import NotFound from "./pages/NotFound";
 import { ContentProvider } from "./contexts/ContentContext";
 import { EnergyCore } from "@/components/ui/EnergyCore";
@@ -47,7 +46,6 @@ const App = () => {
               <Route path="/solutions" element={<Solutions />} />
               <Route path="/who-we-serve" element={<WhoWeServe />} />
               <Route path="/contact" element={<Contact />} />
-              <Route path="/admin" element={<Admin />} />
               <Route path="*" element={<NotFound />} />
             </Routes>
           </div>
